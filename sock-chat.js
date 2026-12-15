@@ -235,7 +235,7 @@
       @media (max-width: 480px) {
         #sock-chat-widget {
           right: 14px;
-          bottom: 34px;
+          bottom: 134px;
         }
 
         #sock-chat-toggle {

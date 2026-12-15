@@ -32,7 +32,7 @@
       #sock-chat-widget {
           position: fixed !important;
           right: 14px !important;
-          bottom: calc(14px + env(safe-area-inset-bottom)) !important;
+          bottom: 50vh !important;
           z-index: 2147483647 !important;
           font-family: Arial, Helvetica, sans-serif;
           isolation: isolate;

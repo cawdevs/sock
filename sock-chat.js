@@ -27,12 +27,14 @@
         box-sizing: border-box;
       }
 
+      
+
       #sock-chat-widget {
-        position: fixed;
-        right: 22px;
-        bottom: 20px;
-        z-index: 10050;
-        font-family: Arial, Helvetica, sans-serif;
+          position: fixed !important;
+          right: 14px !important;
+          bottom: calc(14px + env(safe-area-inset-bottom)) !important;
+          z-index: 2147483647 !important;
+          font-family: Arial, Helvetica, sans-serif;
       }
 
       #sock-chat-toggle {
@@ -308,7 +310,8 @@
               aria-expanded="false">@sock</button>
     `;
 
-    document.body.appendChild(widget);
+    //document.body.appendChild(widget);
+    document.documentElement.appendChild(widget);
 
     // 3. REFERENCIAS A LOS ELEMENTOS
     const panel = document.getElementById('sock-chat-panel');

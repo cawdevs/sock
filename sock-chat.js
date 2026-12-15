@@ -35,6 +35,7 @@
           bottom: calc(14px + env(safe-area-inset-bottom)) !important;
           z-index: 2147483647 !important;
           font-family: Arial, Helvetica, sans-serif;
+          isolation: isolate;
       }
 
       #sock-chat-toggle {
@@ -60,7 +61,7 @@
         display: none;
         position: absolute;
         right: 0;
-        bottom: 76px;
+        bottom: 84px;
         width: 360px;
         max-width: calc(100vw - 28px);
         height: 500px;
@@ -71,6 +72,8 @@
         border: 1px solid rgba(0, 0, 0, .12);
         border-radius: 14px;
         box-shadow: 0 8px 30px rgba(0, 0, 0, .25);
+        z-index: 2147483647 !important;
+
       }
 
       #sock-chat-panel.sock-chat-open {
@@ -232,7 +235,7 @@
       @media (max-width: 480px) {
         #sock-chat-widget {
           right: 14px;
-          bottom: 14px;
+          bottom: 34px;
         }
 
         #sock-chat-toggle {

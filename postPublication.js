@@ -1602,7 +1602,7 @@ else if (media.match(/\.(mp4|webm|ogg)(\?.*)?$/i)) {
     publicationReactionDiv.className = "icon-reaction-container";
     publicationReactionDiv.style.marginBottom = '20px';
 
-    await getReactions(selected_username,nftUsername, id , publicationReactionDiv,media);
+    await getReactions(selected_username,nftUsername, id , publicationReactionDiv,media,content);
 
 
 

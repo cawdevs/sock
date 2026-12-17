@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", function () {
   // ==============================
   // 2) Tu función getReactions (sin cambios)
   // ==============================
-  function getReactions(username_selected, nftUsername_post, postId, container, media) {
+  function getReactions(username_selected, nftUsername_post, postId, container, media,content) {
         const icons = [
           { id: "comment", icon: "glyphicon-comment", color1: "gray", color2: "blue" },
           { id: "heart",   icon: "glyphicon-heart",   color1: "gray", color2: "red"  },         
@@ -79,7 +79,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
             span.addEventListener("click", async function () {
               toggleReaction(span);
-              await mostrarMenuComentarios(postId, username_selected);
+              await mostrarMenuComentarios(postId, username_selected,content);
             });
           }
           else if (id === "share") {
@@ -358,7 +358,7 @@ function compartir_en_redes_sociales(idPublicacion,idmedia) {
 // ==============================
 // 4) Función para mostrar el menú de comentarios
 // ==============================
-async function mostrarMenuComentarios(publicationId, username) {
+async function mostrarMenuComentarios(publicationId, username, content ) {
   const modalSelector = '#myModal_comentarios';
   const contPadre     = document.getElementById('comentarios-container');
 
@@ -436,7 +436,8 @@ async function mostrarMenuComentarios(publicationId, username) {
           publication_id: publicationId.toNumber ? publicationId.toNumber() : publicationId,
           //id_publication: postId.toNumber ? postId.toNumber() : postId,
           usuario: username,
-          comentario: texto
+          comentario: texto,
+          contenido: content
         })
       });
       if (!response.ok) throw new Error('Error en el servidor');
